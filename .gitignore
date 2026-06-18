@@ -1,0 +1,16 @@
+# 機密檔案（safe-push 自己也會檢查這些）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 作業系統
+.DS_Store
+Thumbs.db
+
+# 編輯器
+.vscode/
+.idea/

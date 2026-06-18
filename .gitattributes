@@ -1,0 +1,5 @@
+# Shell 腳本一律使用 LF，避免 CRLF 導致 Unix 上 bad interpreter 錯誤
+*.sh text eol=lf
+
+# 其餘文字檔交給 git 自動處理
+* text=auto
