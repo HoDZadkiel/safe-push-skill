@@ -35,6 +35,19 @@ Copy-Item -Recurse safe-push-skill "$env:USERPROFILE\.claude\skills\safe-push"
 
 重啟 Claude Code 後即可載入。
 
+### 或：讓 AI agent 幫你安裝
+
+把下面這段直接複製貼給 Claude Code（或其他能操作檔案的 agent），它會自動完成安裝：
+
+```text
+請幫我安裝 safe-push 這個 Claude Code skill。
+從 https://github.com/HoDZadkiel/safe-push-skill clone 或下載內容，
+放到我的 Claude Code skills 目錄底下、資料夾命名為 safe-push
+（~/.claude/skills/safe-push，Windows 為 %USERPROFILE%\.claude\skills\safe-push）。
+資料夾名稱必須是 safe-push，需與 SKILL.md frontmatter 的 name 一致才會被載入。
+完成後提醒我重啟 Claude Code 使其生效。
+```
+
 ## 使用
 
 安裝後，在 Claude Code 對話中提到 push 相關意圖即會自動觸發，例如：
